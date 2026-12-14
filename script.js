@@ -1,73 +1,103 @@
+// let student ={
+//     name: "Alise",
+//     age: 20,
+//     course: "JS",
+//     isActive: true
+// }
+// const btn = document.getElementById("btn");
+// function viewInformation() {
+//     btn.addEventListener("click", function() {
+//         console.log(student);
+//     })
+// }
 
-//     #1
 
-// function checkNumber(number){
-//     if(number > 0) console.log("this number is positive");
-//     else if(number < 0) console.log("this number is negateve");
-//     else console.log("this number equales to zero");
+
+// let user = {
+//     name: "Alise",
+//     age: 20
+// }
+// const change = document.getElementById("change");
+// function changeAge() {
+//     user.age = 25;
+//     console.log(user.age)
+// }
+
+
+// let count = 0;
+
+// const minus = document.getElementById("minus");
+// const plus = document.getElementById("plus");
+// const countElement = document.getElementById("count");
+
+// function add() {
+//     count++;
+//     console.log(count);
+//     countElement.textContent = count;
+// }
+
+// function sub() {
+//     if(count > 0 ){
+//         count--;
+//         console.log(count);
+//         countElement.textContent = count;
 //     }
-//     checkNumber(5);
-//     checkNumber(0);
-//     checkNumber(-1);
-
-
-//      #2
-// let names = ["ანა", "გიორგი", "ნინო", "ლუკა"];
-// names.forEach(name=> console.log(name) );
-
-
-//      #3
-// let numbers = [2, 5, 8, 10, 3];
-// const doubled = numbers.map(number => number*2);
-// console.log(doubled);
-
-
-//      #4
-
-// let grades = [45, 78, 90, 32, 65, 100, 55, 85];
-
-// const filtered = grades.filter(function(grade) { return grade>=51;});
-// console.log(filtered);
-
-
-//      #5
-
-// let prices = [25, 40, 15, 60, 35];
-// const graterThanFifty = prices.some(price=> { return price>=50;});
-// console.log(graterThanFifty);
-
-//      #6
-
-// let scores = [60, 75, 82, 91, 55];
-// let moreThanFifty = scores.every(score => score >= 50);
-// console.log(moreThanFifty);
-
-//      #7
-
-// let values = [12, 5, 28, 7, 19, 30, 3];
-// function getEvenNumbers(values) {
-//     const evenNumbers= values.filter(number=> {
-//         if(number % 2 === 0) return number;
-//     });
-//     console.log(evenNumbers);
-
-//     const plusTen = evenNumbers.map(element => element+=10);
-//     plusTen.forEach(element => console.log(element));
 // }
-// getEvenNumbers(values);
 
-//      #8
 
-// let students = ["ანა", "გიორგი", "ალექსანდრე", "ნინო", "ანდრია"];
 
-// function getNameByLetter(students) {
-//     const filtered = students.filter(name => {
-//         if(name.charAt(0) ==="ა") return name;
-//     });
-//     console.log(filtered);
+// let user = {
+//     name: "Alise",
+//     sayHello(){
+//         console.log("hello "+ this.name);
+//     }
 // }
-// getNameByLetter(students);
+// user.sayHello()
 
 
+// let username = document.getElementById("username");
+// function helloFunc() {
+//     console.log("Hello "+ username.value)
+// }
+// helloFunc();
 
+
+// function sayHello(name) {
+//     console.log("Hello " + name);
+// }
+// function greet(callback) {
+//     callback ("John");
+// }
+// greet(sayHello);
+
+
+// let user ={
+//     name: "Alise",
+//     age: 20,
+//     city: "Tbilisi"
+// }
+// const change = document.getElementById("change");
+// const view =document.getElementById("view");
+
+// function viewProfile() {
+//     console.log("user name is " + user.name + " her age is " + user.age + " and city: " + user.city);
+
+// }
+// function changeCity() {
+//     user.city = "Kutaisi";
+//     console.log("now user city is "+ user.city);
+// }
+
+
+let student = {
+    name: "Alise",
+    age: 20,
+    course: "JS",
+    isActive: true
+}
+function viewEverything() {
+    for(let key in student){
+        console.log(key + ": "+ student[key]);
+    }
+}
 
